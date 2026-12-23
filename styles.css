@@ -481,6 +481,9 @@ section{ padding: 90px 32px; }
   background: var(--line);
   transition: transform 0.2s ease;
 }
+/* center the row when the cards don't fill it; auto margins keep scrolling intact when they overflow */
+.social-card:first-child{ margin-left: auto; }
+.social-card:last-child{ margin-right: auto; }
 .social-card:hover{ transform: translateY(-4px); }
 .social-card img{
   display:block;
